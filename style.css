@@ -46,3 +46,133 @@ header{
         display: none;
     }
 }
+/*------------------------sec1-------------------------------*/
+.section1 {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.sec1-left h1 {
+    color: #8BAC3E;
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.sec1-left p {
+    color: #757575;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.sec1-btn {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.shadow-btn {
+    padding: 12px 24px;
+    box-shadow: 0 10px 25px rgba(139, 172, 62, 0.35);
+}
+
+.sec-btn {
+    background-color: #F2F2F2;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 24px;
+    color: #333333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.sec1-right {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec1-ci {
+    width: 470px;
+    height: 470px;
+    background-color: rgba(196, 196, 196, 0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img {
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+}
+
+.food-card {
+    position: absolute;
+    bottom: 20px;
+    left: -50px;
+    padding: 14px 22px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 260px;
+}
+
+.card1-img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card-info h3 {
+    font-size: 15px;
+    color: #000000;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.card-info p {
+    font-size: 12px;
+    color: #757575;
+    margin-bottom: 6px;
+}
+
+.star img {
+    height: 14px;
+    display: block;
+}
+
+@media (max-width: 500px) {
+    .section1 {
+        flex-direction: column;
+    }
+    .sec1-left h1 {
+        font-size: 42px;
+    }
+    .sec1-ci {
+        width: 300px;
+        height: 300px;
+    }
+    .card-img {
+        width: 250px;
+        height: 250px;
+    }
+    .food-card {
+        left: 100px;
+        bottom: -10px;
+        width: 230px;
+    }
+}
+/*------------------sec2---------------------*/
