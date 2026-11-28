@@ -311,10 +311,8 @@ header{
     display: block;
 }
 
-/* Адаптив под телефон */
-@media (max-width: 600px) {
-    .sec2-top h2,
-    .sec2-top h3 {
+@media (max-width: 500px) {
+    .sec2-top h2, .sec2-top h3 {
         font-size: 28px;
     }
 
@@ -327,11 +325,124 @@ header{
         flex: 0 0 175px;
         height: 160px;
     }
-    .sec2-green, .sec-blue, .sec-mint{
-       
-    }
 
     .sec2-nav {
+        display: none;
+    }
+}
+/*-----------------sec3--------------*/
+.section3 {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 15px;
+}
+
+.sec3-top h2 {
+    color: #333333;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.sec3-top h3 {
+    color: #8BAC3E;
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.sec3-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.sec3-card {
+    min-width: 220px;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.sec3-card:hover, .sec3-card.active {
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+}
+
+.sec3-img {
+    width: 118px;
+    height: 118px;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.sec3-card h4 {
+    color: #000000;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.sec3-cat {
+    color: #DAEADE;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.sec3-star img {
+    height: 13px;
+    display: block;
+}
+
+.sec3-green  { 
+    background-color: #F0FEEB; 
+}
+.sec3-blue   { 
+    background-color: #E6F3F5;
+ }
+.sec3-purple { 
+    background-color: #EAEEFA; 
+}
+.sec3-pink   { 
+    background-color: #F9EEF3; 
+}
+.sec3-lime   { 
+    background-color: #F3F7D9;
+ }
+
+.sec3-bottom {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+.sec3-btn {
+    padding: 13px 28px;
+    box-shadow: 0 10px 24px rgba(139, 172, 62, 0.3);
+}
+
+@media (max-width: 500px) {
+    .section3 {
+        margin: 50px auto;
+    }
+
+    .sec3-top h2, .sec3-top h3 {
+        font-size: 26px;
+    }
+
+    .sec3-list {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .sec3-card {
+        flex: none;
+        width: 100%;
+    }
+    .sec3-bottom, .sec3-btn {
         display: none;
     }
 }
